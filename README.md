@@ -9,3 +9,10 @@ A clean and modern **one-page CV** built with **HTML & CSS**, featuring a struct
 - Experience  
 - Projects  
 - Education  
+
+## 🚀 Features
+
+- Fully responsive one-page layout  
+- Clean and structured design  
+- Modern UI with consistent spacing and typography  
+- Built using pure HTML & CSS (no JavaScript)  
